@@ -4,6 +4,18 @@ This application uses release dates from the `version` file instead of semantic 
 
 ## Unreleased
 
+## 2027-01-01
+
+- Applied security updates to all gems and Node packages within their allowed
+  version ranges. `bundle-audit` and `yarn audit` report no known vulnerabilities.
+- Security fixes for gems: Puma 8.2.1, Rack 3.2.9, websocket-driver 0.9.2,
+  websocket-extensions 0.3.0, Nokogiri 1.20.0, action_text-trix 2.1.21,
+  crass 1.0.10, msgpack 1.8.8, Bootsnap 1.27.2, rack-mini-profiler 5.0.2,
+  RDoc 8.2.0, and SimpleCov 1.4.0.
+- Security fixes for Node packages: Vite (8.3.7 or later, now 8.4.6), immutable,
+  picomatch, and source-map-js.
+- Updated Sentry to 7.3.0, Sidekiq to 8.1.8, pg to 1.7.1, and New Relic to 10.10.0.
+
 ## 2026-11-06
 
 - Fix Timeout::Error on login
